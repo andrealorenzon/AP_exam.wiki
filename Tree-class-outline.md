@@ -1,0 +1,1 @@
+should we implement pairs(K,V) ?
