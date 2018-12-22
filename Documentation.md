@@ -20,3 +20,5 @@ If you write a file or class, include this header:
      * @see http://www.stack.nl/~dimitri/doxygen/docblocks.html
      * @see http://www.stack.nl/~dimitri/doxygen/commands.html
      */
+
+For additional syntax: http://www.doxygen.nl/manual/docblocks.html
