@@ -2,7 +2,7 @@ This could be a larger issue to fix.
 
 Something on tree balancing: https://appliedgo.net/balancedtree/  (ok, it's Go, but it's well explained)
 
-We should add a  "balance" integer to every node, calculated when inserting children, and eventually leading to rotations and better balance.
+Could we add a  "balance" integer to every node, calculated when inserting children, and eventually leading to rotations and better balance.
 
 There are different approaches:
 
